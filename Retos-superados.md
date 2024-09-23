@@ -1,0 +1,1 @@
+Aqui van los retos que superamos durante el desarrollo de la practica
