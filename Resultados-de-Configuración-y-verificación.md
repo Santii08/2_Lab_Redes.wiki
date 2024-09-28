@@ -136,3 +136,5 @@ Y el segundo, un DNS server solo se encargara de traducir la dirección IP en el
 ![image](https://github.com/user-attachments/assets/f1dbf38e-7750-4ace-9fa5-610c8a001d10)
 
 ![image](https://github.com/user-attachments/assets/fa1e8b7a-ff8b-4163-8cb4-fd04635d9fbf)
+
+### PRUEBA CORRECTO FUNCIONAMIENTO
