@@ -29,7 +29,7 @@ Configuramos cada puerto respectivo del switch con la VLAN correspondiente indic
 
 ![image](https://github.com/user-attachments/assets/cdb1cc58-5ee9-45eb-b1d8-22984dfbcc5e)
 
-# VLAN 20
+### VLAN 20
 PC1
 ![image](https://github.com/user-attachments/assets/c85d0ca1-ca59-4b93-9378-4610b6ab904e)
 PC3
