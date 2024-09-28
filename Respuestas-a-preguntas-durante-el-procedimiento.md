@@ -1,5 +1,5 @@
 ## Tabla de direccionamiento
-Para comprobar la configuración en la tabla de enrutamiento de cada uno de los enlaces intermedios que establecen la comunicación entre la red SOHO y los servidores remotos se hace uso del comando `show ip route` en la línea de comandos que ofrece Packet Tracer para cada enrutador de la red. Alternativamente se puede hacer uso de un pc o laptop conectado mediante un cable de consola para visualizar la configuración desde estos mismos. A continuación se muestran las tablas de enrutamiento configuradas para cada enrutador en la topología presentada.
+Para comprobar las direcciones ip asignadas a cada dispositivo de red se hace uso del comando ´show ip interface brief´ en el modo privilegiado en cada dispositivo de red
 
 ### Red SOHO
 <img src = 'https://github.com/user-attachments/assets/cc083b8f-5317-41a6-8cd9-4c449eafd6d5' width = "600"> 
