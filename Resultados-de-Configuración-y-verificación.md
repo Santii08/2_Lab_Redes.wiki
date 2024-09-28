@@ -142,3 +142,19 @@ Y el segundo, un DNS server solo se encargara de traducir la dirección IP en el
 Esta es nuestra topología, desde cada una de nuestros dispositivos de la RED SOHO, sin importar su VLAN tenemos acceso a la pagina web jdd.net
 
 ![image](https://github.com/user-attachments/assets/27924bbb-0141-480b-b85c-603ec9372a49)
+
+La siguiente imagen representa la VLAN de cada dispositivo, para demostrar su correcto funcionamiento, tomare uno de cada VLAN e ingresaremos a la pagina web jdd.net
+
+![image](https://github.com/user-attachments/assets/d2f93a63-c124-4d81-9b37-7271c20ef24e)
+
+Desde PC1
+
+![image](https://github.com/user-attachments/assets/df4fccc8-ad79-4450-9dc2-2a9f9d2fc729)
+
+Desde PC2
+
+![image](https://github.com/user-attachments/assets/2f6fe570-7ec4-4b56-a4d5-ce952a94cc67)
+
+Desde Laptop
+
+![image](https://github.com/user-attachments/assets/8022918d-335e-4e5b-8cf5-66bb1c662e6d)
