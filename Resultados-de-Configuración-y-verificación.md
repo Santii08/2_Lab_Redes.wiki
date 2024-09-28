@@ -116,4 +116,6 @@ En el siguiente Router veremos la misma configuración, cada conexión serial te
 
 El ultimo Router dentro de la zona de Internet esta conectado con el Router de la zona de Servers, por lo tanto tendrá dos direcciones IP configuradas en sus terminales seriales.
 
-![image](https://github.com/user-attachments/assets/2566bf55-e899-4f77-b5d9-ab3121118d33)
+![Imagen de WhatsApp 2024-09-28 a las 17 40 31_eeefb47e](https://github.com/user-attachments/assets/36457c08-9276-4171-9fcc-7a99b46b49be)
+
+![image](https://github.com/user-attachments/assets/71c7c074-240b-47c4-87bb-7af31c6739e5)
