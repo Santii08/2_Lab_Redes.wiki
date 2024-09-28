@@ -84,3 +84,15 @@ Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente
 Y aunque la VLAN 99 no se ve de una manera tan especifica como las anteriores, es tan importante como ellas, esta VLAN es nativa, que se utiliza en los enlaces troncales, los cuales permiten el trafico de múltiples VLANs atreves de una sola conexión física entre switches, routers o access points. Por ejemplo en en el switch 2 podemos ver como la VLAN 99 se encarga de este enlace troncal
 
 ![image](https://github.com/user-attachments/assets/36310437-5b9b-4b48-a874-78f939fa1325)
+
+##INTERNET
+
+La conexion entre la Red SOHO e ISP_BOG esta dada de la siguiente forma, teniendo en cuenta que a cada uno de nuestros routers le agregamos el modulo WIC-2T para conexiones seriales.
+
+![image](https://github.com/user-attachments/assets/59f28e8c-9310-4498-8b7f-cdb5b3b00ae6)
+
+Usaremos la IP publica a continuacion.
+
+![image](https://github.com/user-attachments/assets/fa43af9b-e4d6-4492-bba9-028e0b81a106)
+
+
