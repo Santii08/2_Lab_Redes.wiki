@@ -21,7 +21,7 @@ IP SERVER
 
 ## RED SOHO
 
-Realizamos el estudio correspondiente para el subneteo, teniendo en cuenta las especificaciones por cada VLAN, las VLAN 20 Y 40 requieren 1022 clientes cada una, mientras que las VLAN 55 y 99 requieren tan solo 254 clientes cada una, por lo tanto obtuvimos la siguiente tabla después de realizar los debidos procedimientos.
+Realizamos el estudio correspondiente para el Subneteo, teniendo en cuenta las especificaciones por cada VLAN, las VLAN 20 Y 40 requieren 1022 clientes cada una, mientras que las VLAN 55 y 99 requieren tan solo 254 clientes cada una, por lo tanto obtuvimos la siguiente tabla después de realizar los debidos procedimientos.
 
 ![Imagen de WhatsApp 2024-09-28 a las 16 09 10_445111dc](https://github.com/user-attachments/assets/01eb0ca9-05d3-4e94-935b-4028348880ac)
 
@@ -43,7 +43,7 @@ SmartPhone
 
 ![image](https://github.com/user-attachments/assets/c4806b69-9d73-4080-9e65-7141111b7219)
 
-Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 20 que va desde el rango 172.20.0.0 hasta 172.20.3.255
+Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 20 que va desde el rango 172.20.0.0 hasta 172.20.3.255.
 
 ### VLAN 40
 
@@ -59,7 +59,7 @@ Tablet
 
 ![image](https://github.com/user-attachments/assets/6eb0052e-5d4c-450d-8b85-b1f608d1beec)
 
-Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 40 que va desde el rango 172.20.4.0 hasta 172.20.7.255
+Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 40 que va desde el rango 172.20.4.0 hasta 172.20.7.255.
 
 ### VLAN 55
 
@@ -77,3 +77,4 @@ Laptop
 
 ![image](https://github.com/user-attachments/assets/b5ece467-62c8-4033-bf9b-b9153069773f)
 
+Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 55 que va desde el rango 172.20.8.0 hasta 172.20.8.255, y aunque las impresoras no tengan una IP, su default Gateway es respectivamente el de la VLAN 55.
