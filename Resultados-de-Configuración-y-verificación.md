@@ -119,3 +119,20 @@ El ultimo Router dentro de la zona de Internet esta conectado con el Router de l
 ![Imagen de WhatsApp 2024-09-28 a las 17 40 31_eeefb47e](https://github.com/user-attachments/assets/36457c08-9276-4171-9fcc-7a99b46b49be)
 
 ![image](https://github.com/user-attachments/assets/71c7c074-240b-47c4-87bb-7af31c6739e5)
+
+### SERVERS
+
+En la zona de servers, encontraremos dos servers el primero, Web server que se encargara de la configuración de la pagina desde su parte visual, por esta razón solo encontraremos habilitado el servicio HTTP, con la conexiones en el puerto 80.
+
+![image](https://github.com/user-attachments/assets/82a1abd1-1888-486c-9916-643cc9317971)
+
+Este server tiene la dirección IP respectiva a esta zona.
+
+![image](https://github.com/user-attachments/assets/4edc6c58-a12f-4775-bcfa-a299cdf68471)
+
+
+Y el segundo, un DNS server solo se encargara de traducir la dirección IP en el dominio que buscamos, el cual según los requerimientos será las iniciales de los estudiantes que componen el grupo, en nuestro caso, jdd.net (Juan, Diego, Daniel).
+
+![image](https://github.com/user-attachments/assets/f1dbf38e-7750-4ace-9fa5-610c8a001d10)
+
+![image](https://github.com/user-attachments/assets/fa1e8b7a-ff8b-4163-8cb4-fd04635d9fbf)
