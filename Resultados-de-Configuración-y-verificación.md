@@ -85,7 +85,7 @@ Y aunque la VLAN 99 no se ve de una manera tan especifica como las anteriores, e
 
 ![image](https://github.com/user-attachments/assets/36310437-5b9b-4b48-a874-78f939fa1325)
 
-##INTERNET
+## INTERNET
 
 La conexion entre la Red SOHO e ISP_BOG esta dada de la siguiente forma, teniendo en cuenta que a cada uno de nuestros routers le agregamos el modulo WIC-2T para conexiones seriales.
 
