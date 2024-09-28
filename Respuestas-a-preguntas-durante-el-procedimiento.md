@@ -130,31 +130,31 @@ De esta forma, se comprueba la conectividad de los dispositivos a la puerta de e
 ## Servicio web
 Para comprobar el funcionamiento del servicio web se hace uso del navegador web incluido en todos los dispositivos cliente.
 
-<img src = "https://github.com/user-attachments/assets/16d2c57e-fba3-4d94-b7e8-87128abe51f9" width = "600">
+<img src = "https://github.com/user-attachments/assets/16d2c57e-fba3-4d94-b7e8-87128abe51f9" width = "400">
 
 Tablet
 
-<img src = "https://github.com/user-attachments/assets/2771cdcc-e627-48a0-8f7f-b9afc35b73d7" width = "600">
+<img src = "https://github.com/user-attachments/assets/2771cdcc-e627-48a0-8f7f-b9afc35b73d7" width = "400">
 
 Laptop
 
-<img src = "https://github.com/user-attachments/assets/53763869-47d1-4c55-8528-aa6c797e6995" width = "600">
+<img src = "https://github.com/user-attachments/assets/53763869-47d1-4c55-8528-aa6c797e6995" width = "400">
 
 Pc1
 
-<img src = "https://github.com/user-attachments/assets/fc5d0e1e-3e3a-425e-acbe-476e7e246fe6" width = "600">
+<img src = "https://github.com/user-attachments/assets/fc5d0e1e-3e3a-425e-acbe-476e7e246fe6" width = "400">
 
 Pc2
 
-<img src = "https://github.com/user-attachments/assets/c9ed19ea-2eb0-4dd9-a487-01530a2ab36d" width = "600">
+<img src = "https://github.com/user-attachments/assets/c9ed19ea-2eb0-4dd9-a487-01530a2ab36d" width = "400">
 
 Pc3
 
-<img src = "https://github.com/user-attachments/assets/d09f09be-c032-4576-8599-76af33f1ccbd" width = "600">
+<img src = "https://github.com/user-attachments/assets/d09f09be-c032-4576-8599-76af33f1ccbd" width = "400">
 
 Pc4
 
-<img src = "https://github.com/user-attachments/assets/266aad5d-f0e1-475b-bc98-247cfcf6333c" width = "600">
+<img src = "https://github.com/user-attachments/assets/266aad5d-f0e1-475b-bc98-247cfcf6333c" width = "400">
 
 Smartphone
 
