@@ -1,4 +1,4 @@
-### CONFIGURACION IP
+## CONFIGURACION IP
 Teniendo en cuenta que nuestro grupo es el numero 4, nuestras configuraciones de IP serian: 
 
 IP RED SOHO
@@ -84,7 +84,7 @@ Y aunque la VLAN 99 no se ve de una manera tan especifica como las anteriores, e
 
 ![image](https://github.com/user-attachments/assets/36310437-5b9b-4b48-a874-78f939fa1325)
 
-### INTERNET
+## INTERNET
 
 La conexion entre la Red SOHO e ISP_BOG esta dada de la siguiente forma, teniendo en cuenta que a cada uno de nuestros routers le agregamos el modulo WIC-2T para conexiones seriales.
 
@@ -119,7 +119,7 @@ El ultimo Router dentro de la zona de Internet esta conectado con el Router de l
 
 ![image](https://github.com/user-attachments/assets/71c7c074-240b-47c4-87bb-7af31c6739e5)
 
-### SERVERS
+## SERVERS
 
 En la zona de servers, encontraremos dos servers el primero, Web server que se encargara de la configuración de la pagina desde su parte visual, por esta razón solo encontraremos habilitado el servicio HTTP, con la conexiones en el puerto 80.
 
@@ -136,7 +136,7 @@ Y el segundo, un DNS server solo se encargara de traducir la dirección IP en el
 
 ![image](https://github.com/user-attachments/assets/fa1e8b7a-ff8b-4163-8cb4-fd04635d9fbf)
 
-### PRUEBA CORRECTO FUNCIONAMIENTO
+## PRUEBA CORRECTO FUNCIONAMIENTO
 
 Esta es nuestra topología, desde cada una de nuestros dispositivos de la RED SOHO, sin importar su VLAN tenemos acceso a la pagina web jdd.net
 
