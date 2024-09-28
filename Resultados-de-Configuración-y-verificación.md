@@ -8,4 +8,7 @@ Teniendo en cuenta que nuestro grupo es el numero 4, nuestras configuraciones de
 
 ![image](https://github.com/user-attachments/assets/2226cb40-aeca-4ba4-9ef8-fa0fa7795d83)
 
+![image](https://github.com/user-attachments/assets/b79299af-d179-4e43-9986-7ade7bfd0d8e)
+
+
 
