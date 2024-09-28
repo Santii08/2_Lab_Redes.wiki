@@ -1,3 +1,5 @@
+A continuación se presentan las respuestas a las preguntas plateadas durante el procedimiento, así como las capturas de las comprobaciones de configuraciones y conectividad solicitadas.
+
 ## Tabla de direccionamiento
 Para comprobar las direcciones ip asignadas a cada dispositivo de red se hace uso del comando ´show ip interface brief´ en el modo privilegiado en cada dispositivo de red
 
@@ -117,4 +119,44 @@ Ping a Puerta de enlace (vlan 40) desde Tablet
 Ping a Puerta de enlace (vlan 55) desde Pc1
 
 De esta forma, se comprueba la conectividad de los dispositivos a la puerta de enlace de respectiva subred. Esto funciona gracias a que desde el servidor DHCP no solo le asigna una dirección IP de la subred a la que se conecte, sino también le proporciona la puerta de enlace respectiva.
+
+
+## Protocolo STP
+
+## Telnet
+
+## Interfaces de red
+
+## Servicio web
+Para comprobar el funcionamiento del servicio web se hace uso del navegador web incluido en todos los dispositivos cliente.
+
+<img src = "https://github.com/user-attachments/assets/16d2c57e-fba3-4d94-b7e8-87128abe51f9" width = "600">
+
+Tablet
+
+<img src = "https://github.com/user-attachments/assets/2771cdcc-e627-48a0-8f7f-b9afc35b73d7" width = "600">
+
+Laptop
+
+<img src = "https://github.com/user-attachments/assets/53763869-47d1-4c55-8528-aa6c797e6995" width = "600">
+
+Pc1
+
+<img src = "https://github.com/user-attachments/assets/fc5d0e1e-3e3a-425e-acbe-476e7e246fe6" width = "600">
+
+Pc2
+
+<img src = "https://github.com/user-attachments/assets/c9ed19ea-2eb0-4dd9-a487-01530a2ab36d" width = "600">
+
+Pc3
+
+<img src = "https://github.com/user-attachments/assets/d09f09be-c032-4576-8599-76af33f1ccbd" width = "600">
+
+Pc4
+
+<img src = "https://github.com/user-attachments/assets/266aad5d-f0e1-475b-bc98-247cfcf6333c" width = "600">
+
+Smartphone
+
+
 
