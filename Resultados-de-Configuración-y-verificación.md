@@ -45,4 +45,19 @@ SmartPhone
 
 Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 20 que va desde el rango 172.20.0.0 hasta 172.20.3.255
 
+### VLAN 40
+
+PC2
+
+![image](https://github.com/user-attachments/assets/792fa145-14bc-4c45-979d-7cade0d9d4a9)
+
+PC4
+
+![image](https://github.com/user-attachments/assets/ca58aae4-01a5-4ac2-af52-143437ea2642)
+
+Tablet
+
+![image](https://github.com/user-attachments/assets/6eb0052e-5d4c-450d-8b85-b1f608d1beec)
+
+Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 40 que va desde el rango 172.20.4.0 hasta 172.20.7.255
 
