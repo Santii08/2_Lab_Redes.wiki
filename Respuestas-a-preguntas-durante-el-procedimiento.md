@@ -56,5 +56,24 @@ Configuración switch SW2_intranet
 Configuración switch SW3_intranet
 
 
-## Prueba de funcionamiento
+## Conectividad
 
+Para comprobar la conectividad entre dispositivos se hace uso del comando `ping` seguido de la dirección ipv4 de otro dispositivo a comprobar, se hace uso de este comando para comprobar la conectividad entre pares de la misma subred, de distinta subred y con la puerta de enlace de cada vlan. A continuación se muestra la verificación realizada para los 3 casos.
+
+### Ping a dispositivos de una misma vlan
+
+<img src = "https://github.com/user-attachments/assets/15e50c68-0392-478c-b8d6-e3099bcedf48" width = "600">
+
+ping laptop a server (Vlan 55)
+
+<img src = "https://github.com/user-attachments/assets/e4eef025-06bd-47e0-94f3-f90200502ad8" width = "600">
+
+ping pc1 a smartphone (Vlan 20)
+
+<img src = "https://github.com/user-attachments/assets/6d107cfc-16b9-44b8-93d6-5fcd661466ff" width = "600">
+
+ping tablet a pc4 (Vlan 40)
+
+
+### Ping a dispositivos de diferente vlan
+### Ping a puerta de enlace de cada vlan
