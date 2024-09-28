@@ -8,7 +8,7 @@ IP RED SOHO
 
 IP PUBLICA ENTRE RED SOHO Y ISP_BOG
 
-![image](https://github.com/user-attachments/assets/fa43af9b-e4d6-4492-bba9-028e0b81a106)
+![image](https://github.com/user-attachments/assets/6e8128af-dfda-4f29-85cb-54cf01dd7208)
 
 IP INTERNET
 
@@ -91,8 +91,13 @@ La conexion entre la Red SOHO e ISP_BOG esta dada de la siguiente forma, teniend
 
 ![image](https://github.com/user-attachments/assets/59f28e8c-9310-4498-8b7f-cdb5b3b00ae6)
 
-Usaremos la IP publica a continuacion.
+Usaremos la IP publica a continuación.
 
-![image](https://github.com/user-attachments/assets/fa43af9b-e4d6-4492-bba9-028e0b81a106)
+![image](https://github.com/user-attachments/assets/8c5d23c9-e3d0-4a9a-8727-6655358bb628)
+
+Por lo tanto configuramos esta IP publica en la salida serial conectada a ISP_BOG
+
+![image](https://github.com/user-attachments/assets/5efb2115-2331-4f07-974a-10ecf0e55b9b)
+
 
 
