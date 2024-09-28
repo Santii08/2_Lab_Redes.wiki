@@ -1,5 +1,4 @@
-Aqui va Resultados de Configuración y verificación del funcionamiento de la topología
-
+### CONFIGURACION IP
 Teniendo en cuenta que nuestro grupo es el numero 4, nuestras configuraciones de IP serian: 
 
 IP RED SOHO
