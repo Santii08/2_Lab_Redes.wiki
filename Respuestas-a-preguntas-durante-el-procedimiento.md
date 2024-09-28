@@ -1,7 +1,7 @@
 ## Tabla de direccionamiento
 Para comprobar la configuración en la tabla de enrutamiento de cada uno de los enlaces intermedios que establecen la comunicación entre la red SOHO y los servidores remotos se hace uso del comando `show ip route` en la línea de comandos que ofrece Packet Tracer para cada enrutador de la red. Alternativamente se puede hacer uso de un pc o laptop conectado mediante un cable de consola para visualizar la configuración desde estos mismos. A continuación se muestran las tablas de enrutamiento configuradas para cada enrutador en la topología presentada.
 
-![Tabla de direccionamiento red Soho](https://github.com/user-attachments/assets/e2b29c1d-c30b-4c4c-b8ee-6bee054f1cc1)
+![Tabla de direccionamiento red Soho](https://github.com/user-attachments/assets/e2b29c1d-c30b-4c4c-b8ee-6bee054f1cc1 | width = 500)
 
 Red soho
 
@@ -39,3 +39,4 @@ Configuración switch SW3_intranet
 
 
 ## Prueba de funcionamiento
+
