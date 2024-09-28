@@ -112,6 +112,5 @@ En el siguiente Router veremos la misma configuración, cada conexión serial te
 
 ![image](https://github.com/user-attachments/assets/f1a795b8-87db-46ff-aa6b-eabb509f24a5)
 
-![image](https://github.com/user-attachments/assets/12ea7643-8d83-49e2-8ff1-a50fd2da415c)
-
+![image](https://github.com/user-attachments/assets/a7881295-1598-4d32-b13f-07efd0e30324)
 
