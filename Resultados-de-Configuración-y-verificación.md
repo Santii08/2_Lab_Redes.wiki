@@ -4,4 +4,5 @@ Teniendo en cuenta que nuestro grupo es el numero 4, nuestras configuraciones de
 
 ![image](https://github.com/user-attachments/assets/7f463506-81d2-469e-a811-4e444fc21d13)
 
-![image](https://github.com/user-attachments/assets/6a6639b6-38fa-4ea5-ac3c-52c987d3ceb7)
+![image](https://github.com/user-attachments/assets/fa43af9b-e4d6-4492-bba9-028e0b81a106)
+
