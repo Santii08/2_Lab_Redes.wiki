@@ -78,3 +78,9 @@ Laptop
 ![image](https://github.com/user-attachments/assets/b5ece467-62c8-4033-bf9b-b9153069773f)
 
 Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 55 que va desde el rango 172.20.8.0 hasta 172.20.8.255, y aunque las impresoras no tengan una IP, su default Gateway es respectivamente el de la VLAN 55.
+
+### VLAN 99
+
+Y aunque la VLAN 99 no se ve de una manera tan especifica como las anteriores, es tan importante como ellas, esta VLAN es nativa, que se utiliza en los enlaces troncales, los cuales permiten el trafico de múltiples VLANs atreves de una sola conexión física entre switches, routers o access points. Por ejemplo en en el switch 2 podemos ver como la VLAN 99 se encarga de este enlace troncal
+
+![image](https://github.com/user-attachments/assets/36310437-5b9b-4b48-a874-78f939fa1325)
