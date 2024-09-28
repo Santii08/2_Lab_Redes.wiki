@@ -61,3 +61,19 @@ Tablet
 
 Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 40 que va desde el rango 172.20.4.0 hasta 172.20.7.255
 
+### VLAN 55
+
+Server
+
+![image](https://github.com/user-attachments/assets/fa543219-a061-4dd4-aa9a-1cbd2d88acfc)
+
+Printer
+
+![image](https://github.com/user-attachments/assets/5afc0454-06b5-4c90-b9f9-c02748ce1e37)
+
+![image](https://github.com/user-attachments/assets/a27d054a-6cd4-4d5d-9987-29a570de5e60)
+
+Laptop
+
+![image](https://github.com/user-attachments/assets/b5ece467-62c8-4033-bf9b-b9153069773f)
+
