@@ -138,3 +138,7 @@ Y el segundo, un DNS server solo se encargara de traducir la dirección IP en el
 ![image](https://github.com/user-attachments/assets/fa1e8b7a-ff8b-4163-8cb4-fd04635d9fbf)
 
 ### PRUEBA CORRECTO FUNCIONAMIENTO
+
+Esta es nuestra topología, desde cada una de nuestros dispositivos de la RED SOHO, sin importar su VLAN tenemos acceso a la pagina web jdd.net
+
+![image](https://github.com/user-attachments/assets/27924bbb-0141-480b-b85c-603ec9372a49)
