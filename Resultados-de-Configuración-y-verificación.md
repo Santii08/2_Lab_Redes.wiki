@@ -6,3 +6,6 @@ Teniendo en cuenta que nuestro grupo es el numero 4, nuestras configuraciones de
 
 ![image](https://github.com/user-attachments/assets/fa43af9b-e4d6-4492-bba9-028e0b81a106)
 
+![image](https://github.com/user-attachments/assets/2226cb40-aeca-4ba4-9ef8-fa0fa7795d83)
+
+
