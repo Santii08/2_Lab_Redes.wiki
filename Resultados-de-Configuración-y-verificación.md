@@ -95,9 +95,16 @@ Usaremos la IP publica a continuación.
 
 ![image](https://github.com/user-attachments/assets/8c5d23c9-e3d0-4a9a-8727-6655358bb628)
 
-Por lo tanto configuramos esta IP publica en la salida serial conectada a ISP_BOG
+Por lo tanto configuramos esta IP publica en la salida serial de el router de la RED SOHO conectada a ISP_BOG
 
 ![image](https://github.com/user-attachments/assets/5efb2115-2331-4f07-974a-10ecf0e55b9b)
 
+Entre el especio de Internet, haremos lo mismo, cada router tendrá configurado cierta dirección dependiendo de su conexión serial, en este caso ISP_BOG tendrá por un lado la IP publica del router de la RED SOHO y por otro lado el siguiente router ISP_NET que tendrá configurado la IP del espacio de internet.
 
+![image](https://github.com/user-attachments/assets/c9f4ddb0-b281-4838-90a1-88953586b1ae)
+
+Lo cual se ve evidenciado en su configuración
+![image](https://github.com/user-attachments/assets/c8b8837a-c686-4a04-bb19-b66e4274018e)
+
+Si nos fijamos en la conexión serial 0/3/0 se encuentra la IP publica de la RED SOHO, mientras que en la conexión serial 0/3/1 se encuentra la IP correspondiente a la zona de Internet
 
