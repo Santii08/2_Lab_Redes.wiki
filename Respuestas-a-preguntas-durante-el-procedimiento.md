@@ -64,16 +64,57 @@ Para comprobar la conectividad entre dispositivos se hace uso del comando `ping`
 
 <img src = "https://github.com/user-attachments/assets/15e50c68-0392-478c-b8d6-e3099bcedf48" width = "600">
 
-ping laptop a server (Vlan 55)
+Ping laptop a server (Vlan 55)
 
 <img src = "https://github.com/user-attachments/assets/e4eef025-06bd-47e0-94f3-f90200502ad8" width = "600">
 
-ping pc1 a smartphone (Vlan 20)
+Ping pc1 a smartphone (Vlan 20)
 
 <img src = "https://github.com/user-attachments/assets/6d107cfc-16b9-44b8-93d6-5fcd661466ff" width = "600">
 
-ping tablet a pc4 (Vlan 40)
+Ping tablet a pc4 (Vlan 40)
 
 
 ### Ping a dispositivos de diferente vlan
+Para comprobar la conectividad entre pares de distinta vlan se hace entre dispositivos móviles y dispositivos conectados a la red cableada
+
+<img src = "https://github.com/user-attachments/assets/7ca97fb3-7b90-467c-8063-e0028a4103bb" width = "600">
+
+Ping desde Pc1 (vlan 20) a Tablet (vlan 40)
+
+<img src = "https://github.com/user-attachments/assets/7c84bf06-81c3-479d-9369-02b38b972084" width = "600">
+
+Ping desde Pc2 (vlan 40) a printer0 (vlan 55)
+
+<img src = "https://github.com/user-attachments/assets/f797e21a-b243-4ebb-9190-6c32274b4d1b" width = "600">
+
+Ping desde Laptop (vlan 55) a Pc1 (vlan 20)
+
+
+De esta forma se verifica la comunicación entre dispositivos de distinta subred. El funcionamiento se debe a que el router se ha configurado como router-on-a-stick. Esta configuración permite establecer comunicación entre vlans solamente con un router y un switch. Se utiliza un solo puerto Ethernet del router para controlar el tráfico de distintas vlan haciendo uso de subinterfaces
+
+
 ### Ping a puerta de enlace de cada vlan
+
+<img src = "https://github.com/user-attachments/assets/95cf7634-0b85-4ea9-b768-6c2ac9f66f5b" width = "600">
+
+Ping a Puerta de enlace (vlan 20) desde Pc1
+
+<img src = "https://github.com/user-attachments/assets/cba89b86-9cca-40ce-8cb4-b2d1c9f2bf7a" width = "600">
+
+Ping a Puerta de enlace (vlan 40) desde Pc4
+
+<img src = "https://github.com/user-attachments/assets/dd8e8be5-1f62-45f5-a7a3-9db2cc51c2fe" width = "600">
+
+Ping a Puerta de enlace (vlan 20) desde Smartphone
+
+<img src = "https://github.com/user-attachments/assets/137bf7b4-e2d6-49d4-832e-92fe12b99321" width = "600">
+
+Ping a Puerta de enlace (vlan 40) desde Tablet
+
+<img src = "https://github.com/user-attachments/assets/10855d3e-66e3-4188-ad17-88c4768fa61a" width = "600">
+
+Ping a Puerta de enlace (vlan 55) desde Pc1
+
+De esta forma, se comprueba la conectividad de los dispositivos a la puerta de enlace de respectiva subred. Esto funciona gracias a que desde el servidor DHCP no solo le asigna una dirección IP de la subred a la que se conecte, sino también le proporciona la puerta de enlace respectiva.
+
