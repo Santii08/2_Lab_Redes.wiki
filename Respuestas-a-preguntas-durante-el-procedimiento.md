@@ -16,17 +16,26 @@ Switch SW2
 
 ### Internet
 
-<img src = 'https://github.com/user-attachments/assets/aec9c05f-d5f0-470b-9698-ee3d413049a4' width = "600">
+<img src = 'https://github.com/user-attachments/assets/9ee6a6d6-b7d6-4988-8c69-738bf7daba5a' width = "600">
+
+Enrutador isp_bog
+
+<img src = 'https://github.com/user-attachments/assets/2bfec862-5212-449d-a62d-9f72e195e5d5' width = "600">
+
 Enrutador isp_net
 
-Enrutador isp_tx
-Enrutador isp_bog
-<img src = 'https://github.com/user-attachments/assets/15ecab58-5546-4da1-8a30-12c1afe5006d' width = "600">
+<img src = 'https://github.com/user-attachments/assets/8129262a-fa62-4469-8be2-ca48c93eecd2' width = "600">
 
-<img src = 'https://github.com/user-attachments/assets/9f6d847b-5739-4572-bc63-93cf7b2383cd' width = "600">
+Enrutador isp_tx 
 
+### Red de servidores
 
+<img src = "https://github.com/user-attachments/assets/9c01d7c8-e4be-47a3-812d-fb30bf7363fd" width = "600">
 Enrutador R_servers
+
+<img src = "https://github.com/user-attachments/assets/e2a89066-4c91-4376-9a46-9a61fd43d071" width = "600">
+Switch Sw_dmz
+
 
 ## Prueba de vlans
 
