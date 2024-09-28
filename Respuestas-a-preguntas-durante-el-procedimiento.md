@@ -1,1 +1,6 @@
-Aqui van las respuestas a las preguntas formuladas en la sección de procedimiento
+## Tabla de direccionamiento
+
+
+## Prueba de vlans
+
+## Prueba de funcionamiento
