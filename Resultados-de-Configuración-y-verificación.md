@@ -30,15 +30,19 @@ Configuramos cada puerto respectivo del switch con la VLAN correspondiente indic
 ![image](https://github.com/user-attachments/assets/cdb1cc58-5ee9-45eb-b1d8-22984dfbcc5e)
 
 ### VLAN 20
+
 PC1
+
 ![image](https://github.com/user-attachments/assets/c85d0ca1-ca59-4b93-9378-4610b6ab904e)
 
 PC3
+
 ![image](https://github.com/user-attachments/assets/08d18cec-b43a-4e4e-9a8b-d29ce90cd5b3)
 
 SmartPhone
+
 ![image](https://github.com/user-attachments/assets/c4806b69-9d73-4080-9e65-7141111b7219)
 
-Y podemos evidenciar que los dispostivios anteriores se encuentran correctamente en la VLAN 20 que va desde el rango 172.20.0.0 hasta 172.20.3.255
+Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente en la VLAN 20 que va desde el rango 172.20.0.0 hasta 172.20.3.255
 
 
