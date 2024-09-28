@@ -108,3 +108,10 @@ Lo cual se ve evidenciado en su configuración
 
 Si nos fijamos en la conexión serial 0/3/0 se encuentra la IP publica de la RED SOHO, mientras que en la conexión serial 0/3/1 se encuentra la IP correspondiente a la zona de Internet
 
+En el siguiente Router veremos la misma configuración, cada conexión serial tendrá una dirección IP, la diferencia es que este al tener sus dispositivos a los que se conecta dentro de la zona de internet, tendrá IPS correspondientes a las de esta zona por ambas conexiones seriales.
+
+![image](https://github.com/user-attachments/assets/f1a795b8-87db-46ff-aa6b-eabb509f24a5)
+
+![image](https://github.com/user-attachments/assets/12ea7643-8d83-49e2-8ff1-a50fd2da415c)
+
+
