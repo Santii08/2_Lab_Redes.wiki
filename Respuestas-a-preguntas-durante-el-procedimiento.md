@@ -31,9 +31,11 @@ Enrutador isp_tx
 ### Red de servidores
 
 <img src = "https://github.com/user-attachments/assets/9c01d7c8-e4be-47a3-812d-fb30bf7363fd" width = "600">
+
 Enrutador R_servers
 
 <img src = "https://github.com/user-attachments/assets/e2a89066-4c91-4376-9a46-9a61fd43d071" width = "600">
+
 Switch Sw_dmz
 
 
