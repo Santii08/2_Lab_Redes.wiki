@@ -1,1 +1,1 @@
-Welcome to the 2_Lab_Redes wiki!
+[![Lab 2 - Grupo 4](https://youtu.be/rajKXMY6sZo)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
