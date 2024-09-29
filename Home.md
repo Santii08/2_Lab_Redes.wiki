@@ -1,3 +1,3 @@
-`
-<iframe width="560" height="315" src="https://www.youtube.com/embed/rajKXMY6sZo?si=iH7QMa6_VaY2J2by" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-`
+# Lab 2 - Grupo 4
+### Hacer click en la imagen para ver el video
+[![Ver video](https://github.com/user-attachments/assets/45a2e46c-3a81-41d4-bd9a-bc5e34c85a75)](https://www.youtube.com/watch?v=rajKXMY6sZo)
