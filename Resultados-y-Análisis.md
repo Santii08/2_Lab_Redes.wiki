@@ -12,4 +12,19 @@ Por lo tanto Aplicando nuestros conocimientos de redes,  esta mascara de red no 
 ## VLAN 20
 n=10 | 2^n = 1024 | 1024-2 = 1022
 
-Así cumplimos con los clientes o hots. Entonces continuaremos modificando nuestra mascara de red, antes la mascara de red era 255.255.0.0, con 16 unos, esta parte es inmóvil, esta es la proporción de dirección de red, con el n que hallamos, modificaremos la proporción de host, n significaran el numero de 0 y lo demás serán unos, contando de derecha a izquierda, por lo tanto nuestra mascara de red quedaría 255.255.252.0 con un incremente de 4 por lo que el rango varia entre 172.20.0.0 hasta 172.20.3.255
+Así cumplimos con los clientes o host. Entonces continuaremos modificando nuestra mascara de red, antes la mascara de red era 255.255.0.0, con 16 unos, esta parte es inmóvil, esta es la proporción de dirección de red, con el n que hallamos, modificaremos la proporción de host, n significaran el numero de 0 y lo demás serán unos, contando de derecha a izquierda, por lo tanto nuestra mascara de red quedaría 255.255.252.0 con un incremente de 4 por lo que el rango varia entre 172.20.0.0 (Net Id) hasta 172.20.3.255 (Broadcast). Para hallar Net ID debemos realizar una operación and con la mascara y la IP, y para broadcast debemos hacer también una operación and hasta el ultimo 1 de la mascara de red, el resto se completa con unos.
+
+## VLAN 40
+n=10 | 2^n = 1024 | 1024-2 = 1022
+
+Así cumplimos con los clientes o host. Entonces continuaremos modificando nuestra mascara de red, antes la mascara de red era 255.255.0.0, con 16 unos, esta parte es inmóvil, esta es la proporción de dirección de red, con el n que hallamos, modificaremos la proporción de host, n significaran el numero de 0 y lo demás serán unos, contando de derecha a izquierda, por lo tanto nuestra mascara de red quedaría 255.255.252.0 con un incremente de 4 por lo que el rango varia entre 172.20.4.0 (Net Id) hasta 172.20.7.255 (Broadcast). Para hallar Net ID debemos realizar una operación and con la mascara y la IP, y para broadcast debemos hacer también una operación and hasta el ultimo 1 de la mascara de red, el resto se completa con unos.
+
+## VLAN 55
+n=8 | 2^n = 256 | 1024-2 = 254
+
+Así cumplimos con los clientes o host. Entonces continuaremos modificando nuestra mascara de red, antes la mascara de red era 255.255.0.0, con 16 unos, esta parte es inmóvil, esta es la proporción de dirección de red, con el n que hallamos, modificaremos la proporción de host, n significaran el numero de 0 y lo demás serán unos, contando de derecha a izquierda, por lo tanto nuestra mascara de red quedaría 255.255.255.0 con un incremente de 1 por lo que el rango varia entre 172.20.8.0 (Net Id) hasta 172.20.8.255 (Broadcast). Para hallar Net ID debemos realizar una operación and con la mascara y la IP, y para broadcast debemos hacer también una operación and hasta el ultimo 1 de la mascara de red, el resto se completa con unos.
+
+## VLAN 99
+n=8 | 2^n = 256 | 1024-2 = 254
+
+Así cumplimos con los clientes o host. Entonces continuaremos modificando nuestra mascara de red, antes la mascara de red era 255.255.0.0, con 16 unos, esta parte es inmóvil, esta es la proporción de dirección de red, con el n que hallamos, modificaremos la proporción de host, n significaran el numero de 0 y lo demás serán unos, contando de derecha a izquierda, por lo tanto nuestra mascara de red quedaría 255.255.255.0 con un incremente de 1 por lo que el rango varia entre 172.20.9.0 (Net Id) hasta 172.20.9.255 (Broadcast). Para hallar Net ID debemos realizar una operación and con la mascara y la IP, y para broadcast debemos hacer también una operación and hasta el ultimo 1 de la mascara de red, el resto se completa con unos.
