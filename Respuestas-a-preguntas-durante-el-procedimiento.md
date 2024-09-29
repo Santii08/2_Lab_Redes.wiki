@@ -126,6 +126,30 @@ De esta forma, se comprueba la conectividad de los dispositivos a la puerta de e
 ## Telnet
 
 ## Interfaces de red
+Para el enrutamiento dinámico se hizo uso de OSPF aplicado a las interfaces de los enrutadores que conectan con las redes soho con la red de servidores mediante internet
+
+
+<img src = "https://github.com/user-attachments/assets/a5f915db-d3f2-4170-b0f0-111a2f112a25" width = "500">
+
+isp_tx
+
+<img src = "https://github.com/user-attachments/assets/ccb5d93d-e846-4e0c-a68a-b3e06a3ba886" width = "500">
+
+R_servers
+
+<img src = "https://github.com/user-attachments/assets/9b12d9a6-442d-4757-9fb8-acabe5a8fa95" width = "500">
+
+red soho
+
+<img src = "https://github.com/user-attachments/assets/3b1aeeea-4905-40f4-94d4-18800a692c86" width = "500">
+
+isp_bog
+
+<img src = "https://github.com/user-attachments/assets/815f14c4-d814-4264-ba97-7bb5d6c2dbe8" width = "500">
+
+isp_net
+
+
 
 ## Servicio web
 Para comprobar el funcionamiento del servicio web se hace uso del navegador web incluido en todos los dispositivos cliente.
