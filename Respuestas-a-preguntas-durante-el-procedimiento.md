@@ -1,9 +1,9 @@
 A continuación se presentan las respuestas a las preguntas plateadas durante el procedimiento, así como las capturas de las comprobaciones de configuraciones y conectividad solicitadas.
 
-## Tabla de direccionamiento
+# Tabla de direccionamiento
 Para comprobar las direcciones ip asignadas a cada dispositivo de red se hace uso del comando ´show ip interface brief´ en el modo privilegiado en cada dispositivo de red
 
-### Red SOHO
+## Red SOHO
 <img src = 'https://github.com/user-attachments/assets/cc083b8f-5317-41a6-8cd9-4c449eafd6d5' width = "600"> 
 
 Enrutador Red Soho
@@ -16,7 +16,7 @@ Switch SW1
 
 Switch SW2
 
-### Internet
+## Internet
 
 <img src = 'https://github.com/user-attachments/assets/9ee6a6d6-b7d6-4988-8c69-738bf7daba5a' width = "600">
 
@@ -30,7 +30,7 @@ Enrutador isp_net
 
 Enrutador isp_tx 
 
-### Red de servidores
+## Red de servidores
 
 <img src = "https://github.com/user-attachments/assets/9c01d7c8-e4be-47a3-812d-fb30bf7363fd" width = "600">
 
@@ -41,7 +41,7 @@ Enrutador R_servers
 Switch Sw_dmz
 
 
-## Prueba de vlans
+# Prueba de vlans
 
 Para comprobar la creación de las vlan solicitadas se hacer uso del comando `show vlan brief` en la CLI de cada switch de la red SOHO. La información mostrada por la línea de comandos muestra a que vlan está asignada cada interfaz de switch. A continuación se muestra el resultado arrojado.
 
@@ -58,11 +58,11 @@ Configuración switch SW2_intranet
 Configuración switch SW3_intranet
 
 
-## Conectividad
+# Conectividad
 
 Para comprobar la conectividad entre dispositivos se hace uso del comando `ping` seguido de la dirección ipv4 de otro dispositivo a comprobar, se hace uso de este comando para comprobar la conectividad entre pares de la misma subred, de distinta subred y con la puerta de enlace de cada vlan. A continuación se muestra la verificación realizada para los 3 casos.
 
-### Ping a dispositivos de una misma vlan
+## Ping a dispositivos de una misma vlan
 
 <img src = "https://github.com/user-attachments/assets/15e50c68-0392-478c-b8d6-e3099bcedf48" width = "600">
 
@@ -77,7 +77,7 @@ Ping pc1 a smartphone (Vlan 20)
 Ping tablet a pc4 (Vlan 40)
 
 
-### Ping a dispositivos de diferente vlan
+## Ping a dispositivos de diferente vlan
 Para comprobar la conectividad entre pares de distinta vlan se hace entre dispositivos móviles y dispositivos conectados a la red cableada
 
 <img src = "https://github.com/user-attachments/assets/7ca97fb3-7b90-467c-8063-e0028a4103bb" width = "600">
@@ -96,7 +96,7 @@ Ping desde Laptop (vlan 55) a Pc1 (vlan 20)
 De esta forma se verifica la comunicación entre dispositivos de distinta subred. El funcionamiento se debe a que el router se ha configurado como router-on-a-stick. Esta configuración permite establecer comunicación entre vlans solamente con un router y un switch. Se utiliza un solo puerto Ethernet del router para controlar el tráfico de distintas vlan haciendo uso de subinterfaces
 
 
-### Ping a puerta de enlace de cada vlan
+## Ping a puerta de enlace de cada vlan
 
 <img src = "https://github.com/user-attachments/assets/95cf7634-0b85-4ea9-b768-6c2ac9f66f5b" width = "600">
 
@@ -127,7 +127,7 @@ Para obtener información acerca de protocolo Spanning-tree se hace uso del coma
 ![stp](https://github.com/user-attachments/assets/d4ef621c-00e3-457e-8a3a-c8ee35908a7e)
 
 
-## Telnet
+# Telnet
 
 Para hacer telnet desde un PC hacia el router y los switch se hace uso del comando ´telnet´ seguido de la dirección ip de alguna interfaz conectada del dispositivo de red. A continuación se muestra la verificación del funcionamiento de esta herramienta desde un Pc arbitrario.
 
@@ -148,7 +148,7 @@ Telnet en sw2
 Telnet en sw3
 
 
-## Interfaces de red
+# Interfaces de red
 Para el enrutamiento dinámico se hizo uso de OSPF aplicado a las interfaces de los enrutadores que conectan con las redes soho con la red de servidores mediante internet
 
 
@@ -174,7 +174,7 @@ isp_net
 
 
 
-## Servicio web
+# Servicio web
 Para comprobar el funcionamiento del servicio web se hace uso del navegador web incluido en todos los dispositivos cliente.
 
 <img src = "https://github.com/user-attachments/assets/16d2c57e-fba3-4d94-b7e8-87128abe51f9" width = "400">
