@@ -122,6 +122,10 @@ De esta forma, se comprueba la conectividad de los dispositivos a la puerta de e
 
 
 ## Protocolo STP
+Para obtener información acerca de protocolo Spanning-tree se hace uso del comando ´show spanning-tree´ en modo privilegiado desde el CLI de un switch. Para saber que switch de la topología es el puente raíz se debe ubicar una línea que diga ´This bridge is the root´, ademas, esto se comprueba si el switch tiene el root ID más bajo de los demás.
+
+![stp](https://github.com/user-attachments/assets/d4ef621c-00e3-457e-8a3a-c8ee35908a7e)
+
 
 ## Telnet
 
