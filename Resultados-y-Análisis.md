@@ -70,7 +70,7 @@ Así cumplimos con los clientes o host. Entonces continuaremos modificando nuest
 
 #SERVICIOS Y PROTOCOLOS DE RED REQUERIDOS
 
-##DHCP
+## DHCP
 
 Dentro de nuestra RED SOHO tenemos un server DCHP el cual tiene configurado cada una de las VLANS, con su respetivo Gateway, DNS server, Start IP address, Subnet Mask y Max User.
 
@@ -88,7 +88,7 @@ El PC1 como muchos otros dispositivos de la RED SOHO, obtienen su dirección IP 
 
 ![image](https://github.com/user-attachments/assets/4f0f41ad-7660-49f4-89f9-f00997fac890)
 
-##NAT
+## NAT
 
 NAT es la traducción de direcciones de la red, permite que múltiples dispositivos dentro de una red local, que usan direcciones IP privadas, puedan acceder a recursos externos en internet utilizando una dirección IP publica, y como anterior mente lo mencionamos, en este laboratorio encontramos ambos tipos de direciones, tanto publicas como privadas, pero solo encontraremos IP privadas dentro de la RED SOHO, por lo tanto en el Router R_SOHO podremos evidenciar esta configuración:
 
@@ -98,13 +98,13 @@ Si no fijamos, en este caso desde 3 dispositivos en la RED SOHO se hicieron peti
 
 Además con NAT podemos tener un nivel o capa de seguridad utilizando access list, que le permitirá solo ciertas IP
 
-##DNS
+## DNS
 
 El servidor DNS se encarga de traducir una dirección IP a un dominio, en nuestro caso "jdd.net", la dirección que le asignamos a este dominio es la misma que se ve reflejada en la configuración del servidor DCHP en la RED SOHO, permitiendo así la conexión con la pagina web 
 
 ![image](https://github.com/user-attachments/assets/b8a62719-4dd0-4712-a35e-0ba01717ffc4)
 
-##OSPF ENRUTAMIENTO
+## OSPF ENRUTAMIENTO
 
 Este protocolo de enrutamiento es usado para determinar la mejor Ruta para enviar paquetes de datos, esta basado en el algoritmo de Dijkstra, OSPF a diferencia de RIP utiliza una base de datos de estado de enlace que le permite tener una vista completa de la red para calcular la ruta de mas eficiente.
 
@@ -116,4 +116,4 @@ Pero con OSPF es distinto, gracias a este protocolo ISP_NET aunque no esta direc
 
 ![image](https://github.com/user-attachments/assets/8d08d27c-a543-4e59-99f5-4517c9a45707)
 
-##STP
+## STP
