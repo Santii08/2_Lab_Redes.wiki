@@ -24,7 +24,7 @@ Realizamos el estudio correspondiente para el Subneteo, teniendo en cuenta las e
 
 ![Imagen de WhatsApp 2024-09-28 a las 16 09 10_445111dc](https://github.com/user-attachments/assets/01eb0ca9-05d3-4e94-935b-4028348880ac)
 
-Configuramos cada puerto respectivo del switch con la VLAN correspondiente indicada, las cuales eran
+Configuramos cada puerto respectivo del switch con la VLAN correspondiente indicada, las cuales eran:
 
 ![image](https://github.com/user-attachments/assets/cdb1cc58-5ee9-45eb-b1d8-22984dfbcc5e)
 
@@ -80,7 +80,7 @@ Y podemos evidenciar que los dispositivos anteriores se encuentran correctamente
 
 ### VLAN 99
 
-Y aunque la VLAN 99 no se ve de una manera tan especifica como las anteriores, es tan importante como ellas, esta VLAN es nativa, que se utiliza en los enlaces troncales, los cuales permiten el trafico de múltiples VLANs atreves de una sola conexión física entre switches, routers o access points. Por ejemplo en en el switch 2 podemos ver como la VLAN 99 se encarga de este enlace troncal
+Y aunque la VLAN 99 no se ve de una manera tan especifica como las anteriores, es tan importante como ellas, esta VLAN es nativa, que se utiliza en los enlaces troncales, los cuales permiten el trafico de múltiples VLANs atreves de una sola conexión física entre switches, routers o access points. Por ejemplo en en el switch 2 podemos ver como la VLAN 99 se encarga de este enlace troncal.
 
 ![image](https://github.com/user-attachments/assets/36310437-5b9b-4b48-a874-78f939fa1325)
 
@@ -94,7 +94,7 @@ Usaremos la IP publica a continuación.
 
 ![image](https://github.com/user-attachments/assets/8c5d23c9-e3d0-4a9a-8727-6655358bb628)
 
-Por lo tanto configuramos esta IP publica en la salida serial de el router de la RED SOHO conectada a ISP_BOG
+Por lo tanto configuramos esta IP publica en la salida serial de el router de la RED SOHO conectada a ISP_BOG.
 
 ![image](https://github.com/user-attachments/assets/5efb2115-2331-4f07-974a-10ecf0e55b9b)
 
@@ -102,10 +102,10 @@ Entre el especio de Internet, haremos lo mismo, cada router tendrá configurado 
 
 ![image](https://github.com/user-attachments/assets/c9f4ddb0-b281-4838-90a1-88953586b1ae)
 
-Lo cual se ve evidenciado en su configuración
+Lo cual se ve evidenciado en su configuración.
 ![image](https://github.com/user-attachments/assets/c8b8837a-c686-4a04-bb19-b66e4274018e)
 
-Si nos fijamos en la conexión serial 0/3/0 se encuentra la IP publica de la RED SOHO, mientras que en la conexión serial 0/3/1 se encuentra la IP correspondiente a la zona de Internet
+Si nos fijamos en la conexión serial 0/3/0 se encuentra la IP publica de la RED SOHO, mientras que en la conexión serial 0/3/1 se encuentra la IP correspondiente a la zona de Internet.
 
 En el siguiente Router veremos la misma configuración, cada conexión serial tendrá una dirección IP, la diferencia es que este al tener sus dispositivos a los que se conecta dentro de la zona de internet, tendrá IPS correspondientes a las de esta zona por ambas conexiones seriales.
 
@@ -138,11 +138,11 @@ Y el segundo, un DNS server solo se encargara de traducir la dirección IP en el
 
 ## PRUEBA CORRECTO FUNCIONAMIENTO
 
-Esta es nuestra topología, desde cada una de nuestros dispositivos de la RED SOHO, sin importar su VLAN tenemos acceso a la pagina web jdd.net
+Esta es nuestra topología, desde cada una de nuestros dispositivos de la RED SOHO, sin importar su VLAN tenemos acceso a la pagina web jdd.net.
 
 ![image](https://github.com/user-attachments/assets/27924bbb-0141-480b-b85c-603ec9372a49)
 
-La siguiente imagen representa la VLAN de cada dispositivo, para demostrar su correcto funcionamiento, tomare uno de cada VLAN e ingresaremos a la pagina web jdd.net
+La siguiente imagen representa la VLAN de cada dispositivo, para demostrar su correcto funcionamiento, tomare uno de cada VLAN e ingresaremos a la pagina web jdd.net.
 
 ![image](https://github.com/user-attachments/assets/d2f93a63-c124-4d81-9b37-7271c20ef24e)
 
