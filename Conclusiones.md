@@ -1,0 +1,1 @@
+El diseño, mantenimiento y manejo de redes informáticas ha sido cada vez más complejo. Conforme avanza la tecnología para las redes y comunicación de datos y los problemas 
