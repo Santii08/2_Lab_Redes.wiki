@@ -69,7 +69,7 @@ Así cumplimos con los clientes o host. Entonces continuaremos modificando nuest
 
 ![image](https://github.com/user-attachments/assets/e820da47-d271-41c0-b01b-3cadbac6a5b0)
 
-#SERVICIOS Y PROTOCOLOS DE RED REQUERIDOS
+# SERVICIOS Y PROTOCOLOS DE RED REQUERIDOS
 
 ## DHCP
 
@@ -77,7 +77,7 @@ Dentro de nuestra RED SOHO tenemos un server DCHP el cual tiene configurado cada
 
 ![image](https://github.com/user-attachments/assets/6188729b-690b-4e1e-9560-48dd70cdcbc9)
 
-Cada dispositivo que quiera hacer parte de la RED SOHO lo hará de forma Dinámica, y aquí entra en juego nuestro server DCHP, cada vez que un dispositivo independientemente de la VLAN a la q se conecte, desee una dirección IP, hará una petición al Router el cual lo dirigirá al server DCHP, por esto el server DCHP tiene cada una de las VLANS registradas, además es importante aclarar que también tiene configurado el DNS server, para así conocer la IP del Dominio cuando se desee entrar a la pagina web, en este DCHP server las direcciones que se otorgaran comenzaran desde 10 IP después a la inicial, lo cual se decidió para que estas IP puedan ser usadas para dispositivos de configuración, como access point, pensando en el crecimiento o futuros cambios en la red. Las IP iniciaran desde 172.20.0.10 , 172.20.4.10, 172.20.8.10 y 172.20.9.10 cada una correspondiente a las VLAN 20, 40, 55 y 99 respectivamente.
+Cada dispositivo que quiera hacer parte de la RED SOHO lo hará de forma Dinámica, y aquí entra en juego nuestro server DCHP, cada vez que un dispositivo independientemente de la VLAN a la q se conecte, desee una dirección IP, hará una petición al Router el cual lo dirigirá al server DCHP, por esto el server DCHP tiene cada una de las VLANS registradas, además es importante aclarar que también tiene configurado el DNS server, para así conocer la IP del Dominio cuando se desee entrar a la pagina web, en este DCHP server las direcciones que se otorgaran comenzaran desde 10 IP después a la inicial, lo cual se decidió para que estas IP puedan ser usadas para dispositivos de configuración, como access point, pensando en el crecimiento o futuros cambios en la red. Las IP iniciaran desde 172.20.0.10 , 172.20.4.10, 172.20.8.10 y 172.20.9.10 cada una correspondiente a las VLAN 20, 40, 55 y 99 respectivamente. [3]
 
 ![image](https://github.com/user-attachments/assets/02da3e2f-10f3-4f57-b883-235d888213a1)
 
@@ -85,7 +85,7 @@ Y por esta misma razón el máximo de usuarios no será el requerido, 1022 o 254
 
 ![image](https://github.com/user-attachments/assets/83e0c7d5-ee69-46c0-a90f-d520e02254e9)
 
-El PC1 como muchos otros dispositivos de la RED SOHO, obtienen su dirección IP de esta manera, el esta conectado en la VLAN 20, por lo tanto el servidor DCHP le proporcionara una IP dentro del rango anteriormente configurado en el, al igual que le otorgara el DNS server y el Default Gateway.
+El PC1 como muchos otros dispositivos de la RED SOHO, obtienen su dirección IP de esta manera, el esta conectado en la VLAN 20, por lo tanto el servidor DCHP le proporcionara una IP dentro del rango anteriormente configurado en el, al igual que le otorgara el DNS server y el Default Gateway. 
 
 ![image](https://github.com/user-attachments/assets/4f0f41ad-7660-49f4-89f9-f00997fac890)
 
@@ -97,11 +97,11 @@ NAT es la traducción de direcciones de la red, permite que múltiples dispositi
 
 Si no fijamos, en este caso desde 3 dispositivos en la RED SOHO se hicieron peticiones al servidor, o se enviaron paquetes fuera de la RED SOHO, pero nos enfocaremos en el primero. Inside hace referencia al lugar de salida de paquetes, y Outside al lugar de llegada, Global hacer referencia a la IP publica, y Inside a la IP privada, al revisar la columna Inside local encontremos la IP privada del dispositivo, el cual pertenece a la VLAN 40, esto lo sabemos por su rango de IP ya que la VLAN 40 de 172.20.4.0 hasta 172.20.7.255. Pero tenemos además 3 columnas adicionales, la primera, Inside Global hace referencia a la IP publica que se le esta dando a ese paquete que sale de la RED SOHO, es el trabajo de NAT traduciendo de IP privada a publica y como habíamos visto, nuestras IP publica estaría en el rango de 200.190.4.0, lo cual coincide perfectamente. Si nos fijamos en la dos ultimas columnas de la imagen anterior podemos evidenciar que tiene la misma dirección IP, y esto es por que estas IP son del servidor, y el cual maneja IP Publicas por lo que NAT no tiene q traducir, tanto Outside Local como Outside Global son iguales.
 
-Además con NAT podemos tener un nivel o capa de seguridad utilizando access list, que le permitirá solo ciertas IP
+Además con NAT podemos tener un nivel o capa de seguridad utilizando access list, que le permitirá solo ciertas IP [2]
 
 ## DNS
 
-El servidor DNS se encarga de traducir una dirección IP a un dominio, en nuestro caso "jdd.net", la dirección que le asignamos a este dominio es la misma que se ve reflejada en la configuración del servidor DCHP en la RED SOHO, permitiendo así la conexión con la pagina web 
+El servidor DNS se encarga de traducir una dirección IP a un dominio, en nuestro caso "jdd.net", la dirección que le asignamos a este dominio es la misma que se ve reflejada en la configuración del servidor DCHP en la RED SOHO, permitiendo así la conexión con la pagina web.
 
 ![image](https://github.com/user-attachments/assets/b8a62719-4dd0-4712-a35e-0ba01717ffc4)
 
@@ -109,11 +109,11 @@ El servidor DNS se encarga de traducir una dirección IP a un dominio, en nuestr
 
 Este protocolo de enrutamiento es usado para determinar la mejor Ruta para enviar paquetes de datos, esta basado en el algoritmo de Dijkstra, OSPF a diferencia de RIP utiliza una base de datos de estado de enlace que le permite tener una vista completa de la red para calcular la ruta de mas eficiente.
 
-Por ejemplo tomaremos ISP_NET, el cual esta conectado de manera serial directamente con ISP_BOG e ISP_TX, pero no conoce de la existencia de R_SOHO o a R_Server
+Por ejemplo tomaremos ISP_NET, el cual esta conectado de manera serial directamente con ISP_BOG e ISP_TX, pero no conoce de la existencia de R_SOHO o a R_Server.
 
 ![image](https://github.com/user-attachments/assets/ae03dd02-6074-4287-9c53-1ce72b9b8b70)
 
-Pero con OSPF es distinto, gracias a este protocolo ISP_NET aunque no esta directamente conectado a R_SOHO, conoce sobre el, sobre su conexion serial con ISP_BOG, gracias a la  base de datos de estado de enlace del protocolo OSPF lo cual permite tener una vista completa para tomar el mejor camino, en la siguiente imagen podemos evidenciar desde el Neighbor ID como ISP_NET conoce a R_SOHO y a R_Server ya que estas IP son sus IP publica
+Pero con OSPF es distinto, gracias a este protocolo ISP_NET aunque no esta directamente conectado a R_SOHO, conoce sobre el, sobre su conexion serial con ISP_BOG, gracias a la  base de datos de estado de enlace del protocolo OSPF lo cual permite tener una vista completa para tomar el mejor camino, en la siguiente imagen podemos evidenciar desde el Neighbor ID como ISP_NET conoce a R_SOHO y a R_Server ya que estas IP son sus IP publica. [4]
 
 ![image](https://github.com/user-attachments/assets/8d08d27c-a543-4e59-99f5-4517c9a45707)
 
