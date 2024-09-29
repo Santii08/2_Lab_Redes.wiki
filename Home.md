@@ -1,1 +1,1 @@
-[![Lab 2 - Grupo 4](https://youtu.be/rajKXMY6sZo)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![Lab 2 - Grupo 4](https://youtu.be/rajKXMY6sZo.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
