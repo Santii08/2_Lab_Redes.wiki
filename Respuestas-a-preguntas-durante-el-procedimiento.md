@@ -129,6 +129,25 @@ Para obtener información acerca de protocolo Spanning-tree se hace uso del coma
 
 ## Telnet
 
+Para hacer telnet desde un PC hacia el router y los switch se hace uso del comando ´telnet´ seguido de la dirección ip de alguna interfaz conectada del dispositivo de red. A continuación se muestra la verificación del funcionamiento de esta herramienta desde un Pc arbitrario.
+
+<img src = "https://github.com/user-attachments/assets/862d537e-c7ac-4945-b416-86f27dae7d4d" width = "600">
+
+Telnet en R_soho
+
+<img src = "https://github.com/user-attachments/assets/8771a1ba-2b2d-46eb-b432-aba94bf8169e" width = "600">
+
+Telnet en Sw1
+
+<img src = "https://github.com/user-attachments/assets/b5e6a4fb-cf55-4028-b701-61cf573c95a8" width = "600">
+
+Telnet en sw2
+
+<img src = "https://github.com/user-attachments/assets/e677f644-8db4-47b5-b55c-c6d59f170e87" width = "600">
+
+Telnet en sw3
+
+
 ## Interfaces de red
 Para el enrutamiento dinámico se hizo uso de OSPF aplicado a las interfaces de los enrutadores que conectan con las redes soho con la red de servidores mediante internet
 
