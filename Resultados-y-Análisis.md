@@ -117,3 +117,36 @@ Pero con OSPF es distinto, gracias a este protocolo ISP_NET aunque no esta direc
 ![image](https://github.com/user-attachments/assets/8d08d27c-a543-4e59-99f5-4517c9a45707)
 
 ## STP
+
+STP es un protocolo de red utilizado para evitar bucles en redes que contienen varios switches conectados entre si, donde pueden haber caminos redundantes con problemas de bucles de broadcast.
+
+![image](https://github.com/user-attachments/assets/d17cfc96-fec7-4f05-b260-c27f7bfa9afb)
+
+En este switch, para la VLAN 20, esta configurado de tal forma que la salida Fa 0/4 es un puerto designado, la salida Fa 0/3 es un puerto Root, la salida Fa 0/1 es un puerto Alternativo, y la salida Fa 0/2 es un puerto Designado. Evitando así bucles broadcast entre los switch.
+
+# Flujo de bidireccionalidad
+
+- VLAN 20
+
+PC1 TO WEB SERVER
+
+![image](https://github.com/user-attachments/assets/37fa5903-0240-4a73-ae49-841ac7de1767)
+
+![image](https://github.com/user-attachments/assets/1ff6c3b2-7d0f-4158-8276-fa13cefdc95c)
+
+- VLAN 40
+
+PC2 TO WEB SERVER
+
+![image](https://github.com/user-attachments/assets/73b36d92-2e8c-434a-b530-ef869d06b343)
+
+![image](https://github.com/user-attachments/assets/316bbc28-7558-4c49-9fb3-afdae57a2021)
+
+- VLAN 55
+
+LAPTOP TO WEB SERVER
+
+![image](https://github.com/user-attachments/assets/e1c7896e-098a-46e7-9d77-b6ba0bd98683)
+
+![image](https://github.com/user-attachments/assets/24f2924f-bff1-48d8-b5c7-affc704773ea)
+
