@@ -2,36 +2,38 @@ Puntos solicitados en la sección de Resultados y Análisis
 
 ## Diseño estructurado
 
-# Cuantas subredes necesitamos?
+**- Cuantas subredes necesitamos?**
 
-- Necesitamos 4 subredes, VLAN ID 20 - Guest, VLAN ID 40 - Internal, VLAN ID 55, VLAN ID 99-Native
+-Necesitamos 4 subredes, VLAN ID 20 - Guest, VLAN ID 40 - Internal, VLAN ID 55, VLAN ID 99-Native
 
-# Cuantas dispositivos/hosts necesita cada subred?
+**- Cuantas dispositivos/hosts necesita cada subred?**
 
 -VLAN ID 20 - Guest = 1022
 -VLAN ID 40 - Guest = 1022
 -VLAN ID 55 - Guest = 254
 -VLAN ID 99 - Guest = 254
 
-# Que dispositivos/interfaces hacen parte de la subred?
+**- Que dispositivos/interfaces hacen parte de la subred?**
 
 -VLAN ID 20 - Guest = PC1, PC3, Smartphone
 -VLAN ID 40 - Guest = PC2, PC4, Tablet
 -VLAN ID 55 - Guest = Server, Printer, Laptop
 -VLAN ID 99 - Guest = Switch y Routers
 
-# Cuales partes de la mi red usan dirección privada y cuales dirección publica?
+**- Cuales partes de la mi red usan dirección privada y cuales dirección publica?**
 
 DIRECCIONES PRIVADAS: La RED SOHO con sus distintas VLANS utiliza direcciones privadas internas en el rango 172.20.0.0/16.
 DIRECCIONES PUBLICAS: En los Routers ISP, como ISP_BOG, ISP_TX, ISP_NET, se utiliza direcciones publicas para el enrutamiento entre los Routers que conectan la RED SOHO con el internet y luego con el Server que van en el rango 11.31.9.0/24. Por otro lado, los Servers también usan una subred publica que va en el rango 161.130.5.0/24
 
-# Donde debería conservarse la dirección?
+**- Donde debería conservarse la dirección?**
 
 En dispositivos como impresoras, Routers, o Switches, y servidores los cuales nunca deberían cambiar su dirección, esto porque son dispositivos privilegiados dentro de la red, o son necesarios para la configuración y conectividad.
 
-# Como la dirección de dispositivos debería ser asignada?
+**- Como la dirección de dispositivos debería ser asignada?**
 
 En aquellos dispositivos donde su IP ser única, esta debería ser agregada de manera estática, o si es en DCHP reservando una IP para ellos, y para todos los demás dispositivos se debe asignar por DCHP, debido a que la red puede crecer cada día o cambiar sus dispositivos, además de que son redes muy grandes, no es viable asignar una por una hasta completar los 1022 o 254 hosts.
+
+## Desarrollo del esquema de direccionamiento IPv4
 
 La IP de la RED SOHO esta dada a partir de la imagen dada mas X en el segundo octeto, y X en nuestro caso es 4
 
