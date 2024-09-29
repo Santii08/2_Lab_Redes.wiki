@@ -1,6 +1,6 @@
 Puntos solicitados en la sección de Resultados y Análisis
 
-## Diseño estructurado
+# Diseño estructurado
 
 **- Cuantas subredes necesitamos?**
 
@@ -33,7 +33,7 @@ En dispositivos como impresoras, Routers, o Switches, y servidores los cuales nu
 
 En aquellos dispositivos donde su IP ser única, esta debería ser agregada de manera estática, o si es en DCHP reservando una IP para ellos, y para todos los demás dispositivos se debe asignar por DCHP, debido a que la red puede crecer cada día o cambiar sus dispositivos, además de que son redes muy grandes, no es viable asignar una por una hasta completar los 1022 o 254 hosts.
 
-## Desarrollo del esquema de direccionamiento IPv4
+# Desarrollo del esquema de direccionamiento IPv4
 
 La IP de la RED SOHO esta dada a partir de la imagen dada mas X en el segundo octeto, y X en nuestro caso es 4
 
