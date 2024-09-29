@@ -134,6 +134,10 @@ PC1 TO WEB SERVER
 
 ![image](https://github.com/user-attachments/assets/1ff6c3b2-7d0f-4158-8276-fa13cefdc95c)
 
+PC1 TO GATE WAY
+
+![image](https://github.com/user-attachments/assets/68da6806-2006-4bf1-b963-a876da2a2782)
+
 - VLAN 40
 
 PC2 TO WEB SERVER
@@ -142,6 +146,10 @@ PC2 TO WEB SERVER
 
 ![image](https://github.com/user-attachments/assets/316bbc28-7558-4c49-9fb3-afdae57a2021)
 
+PC2 TO GATE WAY
+
+![image](https://github.com/user-attachments/assets/4daec90c-00d5-473f-8e11-8ccc373e26a6)
+
 - VLAN 55
 
 LAPTOP TO WEB SERVER
@@ -149,4 +157,8 @@ LAPTOP TO WEB SERVER
 ![image](https://github.com/user-attachments/assets/e1c7896e-098a-46e7-9d77-b6ba0bd98683)
 
 ![image](https://github.com/user-attachments/assets/24f2924f-bff1-48d8-b5c7-affc704773ea)
+
+LAPTOP TO GATE WAY
+
+![image](https://github.com/user-attachments/assets/4c1014fb-0085-4494-a940-83a486eb5483)
 
